@@ -230,7 +230,7 @@ See [Security Policy](../blob/main/SECURITY.md) for current audit status.
 
 ### How do I report a vulnerability?
 
-Email security@[your-domain].com with:
+Email acephale4w@outlook.com/accursed.share@icloud.com or 4worlds.4w@gmail.com with:
 - Description of the vulnerability
 - Steps to reproduce
 - Potential impact
