@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Provider Guide](Provider-Guide)
 - [Consumer Guide](Consumer-Guide)
-- [Deployment](Deployment)
+- [Deployment](Deployment-Guide)
 - [FAQ](FAQ)
 
 **Resources**
